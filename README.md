@@ -81,4 +81,4 @@ Data-loading and train/test-split scripts are not included in this archive.
 
 ## Supplementary PDF
 
-If `supplementary.pdf` is included, it contains extra experimental results that did not fit in the main paper (CD diagrams, sensitivity, ablation, and extra metrics). It does not include the sample selection implementation.
+If `supplementary.pdf` is included, it contains extra experimental results that did not fit in the main paper (CD diagrams, sensitivity, and extra metrics). It does not include the sample selection implementation.
