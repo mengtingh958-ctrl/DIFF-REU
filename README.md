@@ -66,7 +66,7 @@ python diffreu_pipeline.py
 
 This example uses a synthetic imbalanced dataset. If diffreu_core.py is missing, train_diffusion() returns a DiffusionHandle containing basic dataset and run information, and the evaluation stops at undersample() as expected.
 
-If a private backend is present, it should be a file named `diffreu_core.py` in the same directory, defining `train_majority_diffusion(...)` and `select_majority(diffusion, X, y) -> (X_bal, y_bal)`. No change to `diffreu_pipeline.py` is required.
+If you have access to the private implementation, save it as diffreu_core.py in the same directory as diffreu_pipeline.py. Define train_majority_diffusion(...) and select_majority(diffusion, X, y) in diffreu_core.py. The latter must return (X_bal, y_bal). You can then run diffreu_pipeline.py as provided.
 
 ## Data format
 
