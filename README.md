@@ -19,8 +19,7 @@ Label convention: **1 = minority**, **0 = majority**, matching the paper experim
 
 ## What is not included
 
-The sample selection module is withheld. Without a local `diffreu_core.py`, `undersample()` raises an error by design, and `train_diffusion()` returns a handle only.
-
+The sample selection module is withheld. If the local diffreu_core.py file is missing, undersample() raises a RuntimeError, and train_diffusion() returns a DiffusionHandle with placeholder metadata in its model field.
 ## Requirements
 
 Python 3.8 or newer.
