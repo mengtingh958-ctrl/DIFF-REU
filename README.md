@@ -64,7 +64,7 @@ Dry-run without the private module:
 python diffreu_pipeline.py
 ```
 
-This command builds a diffusion handle on a synthetic imbalanced dataset and then stops at `undersample()`, which is expected.
+This example uses a synthetic imbalanced dataset. If diffreu_core.py is missing, train_diffusion() returns a DiffusionHandle containing basic dataset and run information, and the evaluation stops at undersample() as expected.
 
 If a private backend is present, it should be a file named `diffreu_core.py` in the same directory, defining `train_majority_diffusion(...)` and `select_majority(diffusion, X, y) -> (X_bal, y_bal)`. No change to `diffreu_pipeline.py` is required.
 
