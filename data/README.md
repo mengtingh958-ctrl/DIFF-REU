@@ -21,6 +21,6 @@ Label convention in the paper: **1 = minority**, **0 = majority**.
 | `car_good` | `car-good.dat` | KEEL Car-good |
 | `page_blocks0` | `page-blocks0.dat` | KEEL Page-blocks0 |
 
-KEEL files keep the original ARFF-style header (`@relation`, `@attribute`, `@data`). UCI files are CSV or the original `.data` dump.
+KEEL files retain their original headers. The @relation directive declares the dataset name, @attribute defines each attribute, and @data marks the beginning of the data section.
 
 Please cite the original UCI / KEEL sources if you reuse these files.
